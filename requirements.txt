@@ -1,0 +1,12 @@
+# Eliora Media Vault — Backblaze Gen Media Hackathon
+# Python 3.11+ (tested on 3.13)
+genblaze-core>=0.3.4
+genblaze-s3>=0.3.4
+python-dotenv>=1.0.0
+boto3>=1.34.0
+Pillow>=10.0.0
+
+# Optional providers (install only what you use)
+# genblaze-openai
+# genblaze-gmicloud
+# genblaze-replicate

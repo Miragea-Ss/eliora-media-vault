@@ -12,7 +12,7 @@
 - [x] Demo video + vault page live
 - [x] JUDGES / DEVPOST / LICENSE / README
 - [x] git 初期化準備（下記）
-- [ ] **Public repo（要 `gh auth login`）**
+- [x] **Public repo:** https://github.com/Miragea-Ss/eliora-media-vault
 - [ ] B2 live（要 `.env` キー · 任意だが審査強化）
 - [ ] Devpost Submit
 

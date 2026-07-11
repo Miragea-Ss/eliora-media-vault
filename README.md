@@ -5,7 +5,8 @@ Local-first creative media vault: generate on your machine (**ComfyUI** or offli
 
 | | |
 |---|---|
-| **Devpost** | [Eliora Media Vault](https://devpost.com/software/eliora-media-vault-local-gen-b2-with-genblaze) (draft) |
+| **GitHub** | https://github.com/Miragea-Ss/eliora-media-vault **(public)** |
+| **Devpost** | [Eliora Media Vault](https://devpost.com/software/eliora-media-vault-local-gen-b2-with-genblaze) (draft → Submit) |
 | **Hackathon** | https://backblaze-generative-media.devpost.com/ |
 | **Deadline** | 2026-08-03 17:00 EDT (2026-08-04 06:00 JST) |
 | **B2 bucket** | `miragea-genmedia-0710` |
@@ -126,8 +127,9 @@ DEVPOST.md  JUDGES.md  LICENSE
 - [x] Short EN demo video (`demo/eliora-media-vault-demo.mp4`)
 - [x] Live static demo URL (media-vault page)
 - [x] Real **ComfyUI** generation path verified on local GPU
-- [ ] Public GitHub repo URL on Devpost + star Genblaze
-- [ ] Live B2 upload with App Key in `.env`
+- [x] Public GitHub repo: https://github.com/Miragea-Ss/eliora-media-vault
+- [ ] Star Genblaze + paste repo URL on Devpost + **Submit**
+- [ ] Live B2 upload with App Key in `.env`（optional strength）
 - [ ] Final Devpost **Submit**
 
 ## Roadmap

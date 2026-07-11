@@ -80,6 +80,7 @@ python scripts/run_vault.py --b2 --source comfy
 
 ## Demo links
 
+- **GitHub (public):** https://github.com/Miragea-Ss/eliora-media-vault  
 - **App / vault page:** https://miragea-ss.github.io/eliora/media-vault/  
 - **Canvas:** https://miragea-ss.github.io/eliora/infinite-canvas.html  
 - **Video:** `demo/eliora-media-vault-demo.mp4` (also `web/demo.mp4`)  
